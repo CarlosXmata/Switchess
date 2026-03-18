@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Switchess | Cultura de Riesgos</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <header class="hero">
+        <h1>Plataforma de Cultura de Riesgos Tecnológicos</h1>
+        <p>Simple, visual y enfocada en impacto real para equipos técnicos y no técnicos.</p>
+      </header>
+
+      <section id="alertBox" class="alert hidden"></section>
+
+      <section class="kpi-grid" id="kpis"></section>
+
+      <section class="grid two-cols">
+        <article class="card">
+          <h2>Indicadores por nivel</h2>
+          <div id="levelBars" class="bars"></div>
+        </article>
+
+        <article class="card">
+          <h2>Matriz de riesgos (Impacto x Probabilidad)</h2>
+          <div id="matrix"></div>
+        </article>
+      </section>
+
+      <section class="grid two-cols">
+        <article class="card">
+          <h2>Registro de riesgos</h2>
+          <form id="riskForm" class="form">
+            <input name="name" placeholder="Nombre del riesgo" required />
+            <textarea name="description" rows="3" placeholder="Descripción" required></textarea>
+            <div class="grid two-cols">
+              <label>Impacto (1-5)
+                <input type="number" name="impact" min="1" max="5" value="3" required />
+              </label>
+              <label>Probabilidad (1-5)
+                <input type="number" name="probability" min="1" max="5" value="3" required />
+              </label>
+            </div>
+            <div class="grid two-cols">
+              <input name="area" placeholder="Área afectada" required />
+              <input type="date" name="date" required />
+            </div>
+            <p id="riskPreview" class="preview"></p>
+            <button type="submit">Reportar riesgo</button>
+          </form>
+        </article>
+
+        <article class="card">
+          <h2>Microlearning</h2>
+          <div class="microlearning">
+            <div>
+              <h3>¿Qué es un riesgo tecnológico?</h3>
+              <p>Situación que puede afectar la operación, la información o tu trabajo diario.</p>
+            </div>
+            <div>
+              <h3>Ejemplos cotidianos</h3>
+              <p>Phishing, pérdida de datos, accesos indebidos o respaldos no probados.</p>
+            </div>
+            <div>
+              <h3>Buenas prácticas</h3>
+              <p>No compartas cuentas, verifica correos, reporta incidentes y protege tus equipos.</p>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <section class="card">
+        <h2>Gestión de riesgos</h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Riesgo</th>
+                <th>Área</th>
+                <th>Nivel</th>
+                <th>Estado</th>
+                <th>Actualizar</th>
+              </tr>
+            </thead>
+            <tbody id="riskRows"></tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
