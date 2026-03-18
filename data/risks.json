@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "name": "Phishing en finanzas",
+    "description": "Correo falso solicitando credenciales del ERP.",
+    "impact": 5,
+    "probability": 4,
+    "area": "Finanzas",
+    "status": "Crítico",
+    "date": "2026-03-18",
+    "createdAt": "2026-03-18T00:00:00Z",
+    "updatedAt": "2026-03-18T00:00:00Z"
+  },
+  {
+    "id": 2,
+    "name": "Respaldos no probados",
+    "description": "No se ha realizado prueba de restauración de backups en RRHH.",
+    "impact": 4,
+    "probability": 3,
+    "area": "Recursos Humanos",
+    "status": "Activo",
+    "date": "2026-03-18",
+    "createdAt": "2026-03-18T00:00:00Z",
+    "updatedAt": "2026-03-18T00:00:00Z"
+  },
+  {
+    "id": 3,
+    "name": "Accesos compartidos",
+    "description": "Varios usuarios usan la misma cuenta para sistema legado.",
+    "impact": 3,
+    "probability": 3,
+    "area": "Operaciones",
+    "status": "En seguimiento",
+    "date": "2026-03-18",
+    "createdAt": "2026-03-18T00:00:00Z",
+    "updatedAt": "2026-03-18T00:00:00Z"
+  }
+]
